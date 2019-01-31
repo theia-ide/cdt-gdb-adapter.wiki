@@ -1,0 +1,1 @@
+You are probably looking for that page in the `cdt-gdb-vscode` repo, [here](https://github.com/theia-ide/cdt-gdb-vscode/wiki/Procedure-to-create-releases-for-Theia).
